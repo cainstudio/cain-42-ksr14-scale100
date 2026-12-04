@@ -1,0 +1,85 @@
+{
+  "schema": "cain42.ksr14.four-surface-sync.v1",
+  "checked_at": "2026-12-02T01:39:34Z",
+  "bundle": "ksr14-scale100-bounded-rsi-2026-12-02",
+  "seal": "OMEGA-000001620",
+  "seal_verdict": "ALLOWED",
+  "merkle_root": "62bee4a2e33bd001da7769637b19909253fc890290f8c3f32cf3b248c07086a8",
+  "huggingface_synced": true,
+  "primary_https_passed": 11,
+  "primary_https_total": 11,
+  "probes": [
+    {
+      "url": "https://clawx.click/",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://clawx.click/paper.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://clawx.click/ksr14-scale100.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://clawx.click/ksr14-scale100-snapshot.json",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://clawx.click/evidence/ksr14-scale100-bounded-rsi-2026-12-02/MANIFEST.json",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://cainstudio.online/",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://cainstudio.online/paper.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://cainstudio.online/ksr14-scale100.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://mcpgate.online/",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://mcpgate.online/paper.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://mcpgate.online/ksr14-scale100.html",
+      "http_status": "200",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "url": "https://audit.cainstudio.online/",
+      "http_status": "000",
+      "ok": false,
+      "error": "curl: (6) Could not resolve host: audit.cainstudio.online"
+    }
+  ]
+}
